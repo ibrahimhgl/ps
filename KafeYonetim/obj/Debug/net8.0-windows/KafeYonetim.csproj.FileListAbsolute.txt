@@ -1,0 +1,54 @@
+C:\Users\TEO\source\repos\KafeYonetim\KafeYonetim\bin\Debug\net8.0-windows\KafeYonetim.exe
+C:\Users\TEO\source\repos\KafeYonetim\KafeYonetim\bin\Debug\net8.0-windows\KafeYonetim.deps.json
+C:\Users\TEO\source\repos\KafeYonetim\KafeYonetim\bin\Debug\net8.0-windows\KafeYonetim.runtimeconfig.json
+C:\Users\TEO\source\repos\KafeYonetim\KafeYonetim\bin\Debug\net8.0-windows\KafeYonetim.dll
+C:\Users\TEO\source\repos\KafeYonetim\KafeYonetim\bin\Debug\net8.0-windows\KafeYonetim.pdb
+C:\Users\TEO\source\repos\KafeYonetim\KafeYonetim\obj\Debug\net8.0-windows\KafeYonetim.Form1.resources
+C:\Users\TEO\source\repos\KafeYonetim\KafeYonetim\obj\Debug\net8.0-windows\KafeYonetim.csproj.GenerateResource.cache
+C:\Users\TEO\source\repos\KafeYonetim\KafeYonetim\obj\Debug\net8.0-windows\KafeYonetim.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TEO\source\repos\KafeYonetim\KafeYonetim\obj\Debug\net8.0-windows\KafeYonetim.AssemblyInfoInputs.cache
+C:\Users\TEO\source\repos\KafeYonetim\KafeYonetim\obj\Debug\net8.0-windows\KafeYonetim.AssemblyInfo.cs
+C:\Users\TEO\source\repos\KafeYonetim\KafeYonetim\obj\Debug\net8.0-windows\KafeYonetim.csproj.CoreCompileInputs.cache
+C:\Users\TEO\source\repos\KafeYonetim\KafeYonetim\obj\Debug\net8.0-windows\KafeYonetim.dll
+C:\Users\TEO\source\repos\KafeYonetim\KafeYonetim\obj\Debug\net8.0-windows\refint\KafeYonetim.dll
+C:\Users\TEO\source\repos\KafeYonetim\KafeYonetim\obj\Debug\net8.0-windows\KafeYonetim.pdb
+C:\Users\TEO\source\repos\KafeYonetim\KafeYonetim\obj\Debug\net8.0-windows\KafeYonetim.genruntimeconfig.cache
+C:\Users\TEO\source\repos\KafeYonetim\KafeYonetim\obj\Debug\net8.0-windows\ref\KafeYonetim.dll
+C:\Users\jemal\Downloads\ps-main\ps-main\KafeYonetim\bin\Debug\net8.0-windows\KafeYonetim.exe
+C:\Users\jemal\Downloads\ps-main\ps-main\KafeYonetim\bin\Debug\net8.0-windows\KafeYonetim.deps.json
+C:\Users\jemal\Downloads\ps-main\ps-main\KafeYonetim\bin\Debug\net8.0-windows\KafeYonetim.runtimeconfig.json
+C:\Users\jemal\Downloads\ps-main\ps-main\KafeYonetim\bin\Debug\net8.0-windows\KafeYonetim.dll
+C:\Users\jemal\Downloads\ps-main\ps-main\KafeYonetim\bin\Debug\net8.0-windows\KafeYonetim.pdb
+C:\Users\jemal\Downloads\ps-main\ps-main\KafeYonetim\obj\Debug\net8.0-windows\KafeYonetim.Form1.resources
+C:\Users\jemal\Downloads\ps-main\ps-main\KafeYonetim\obj\Debug\net8.0-windows\KafeYonetim.Form2.resources
+C:\Users\jemal\Downloads\ps-main\ps-main\KafeYonetim\obj\Debug\net8.0-windows\KafeYonetim.Form3.resources
+C:\Users\jemal\Downloads\ps-main\ps-main\KafeYonetim\obj\Debug\net8.0-windows\KafeYonetim.csproj.GenerateResource.cache
+C:\Users\jemal\Downloads\ps-main\ps-main\KafeYonetim\obj\Debug\net8.0-windows\KafeYonetim.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jemal\Downloads\ps-main\ps-main\KafeYonetim\obj\Debug\net8.0-windows\KafeYonetim.AssemblyInfoInputs.cache
+C:\Users\jemal\Downloads\ps-main\ps-main\KafeYonetim\obj\Debug\net8.0-windows\KafeYonetim.AssemblyInfo.cs
+C:\Users\jemal\Downloads\ps-main\ps-main\KafeYonetim\obj\Debug\net8.0-windows\KafeYonetim.csproj.CoreCompileInputs.cache
+C:\Users\jemal\Downloads\ps-main\ps-main\KafeYonetim\obj\Debug\net8.0-windows\KafeYonetim.dll
+C:\Users\jemal\Downloads\ps-main\ps-main\KafeYonetim\obj\Debug\net8.0-windows\refint\KafeYonetim.dll
+C:\Users\jemal\Downloads\ps-main\ps-main\KafeYonetim\obj\Debug\net8.0-windows\KafeYonetim.pdb
+C:\Users\jemal\Downloads\ps-main\ps-main\KafeYonetim\obj\Debug\net8.0-windows\KafeYonetim.genruntimeconfig.cache
+C:\Users\jemal\Downloads\ps-main\ps-main\KafeYonetim\obj\Debug\net8.0-windows\ref\KafeYonetim.dll
+C:\Users\jemal\Downloads\ps-main\ps-main\KafeYonetim\obj\Debug\net8.0-windows\KafeYonetim.Form4.resources
+C:\Users\Boss\Desktop\bitirme projesi\ps-main\ps-main\ps-main\KafeYonetim\bin\Debug\net8.0-windows\KafeYonetim.exe
+C:\Users\Boss\Desktop\bitirme projesi\ps-main\ps-main\ps-main\KafeYonetim\bin\Debug\net8.0-windows\KafeYonetim.deps.json
+C:\Users\Boss\Desktop\bitirme projesi\ps-main\ps-main\ps-main\KafeYonetim\bin\Debug\net8.0-windows\KafeYonetim.runtimeconfig.json
+C:\Users\Boss\Desktop\bitirme projesi\ps-main\ps-main\ps-main\KafeYonetim\bin\Debug\net8.0-windows\KafeYonetim.dll
+C:\Users\Boss\Desktop\bitirme projesi\ps-main\ps-main\ps-main\KafeYonetim\bin\Debug\net8.0-windows\KafeYonetim.pdb
+C:\Users\Boss\Desktop\bitirme projesi\ps-main\ps-main\ps-main\KafeYonetim\obj\Debug\net8.0-windows\KafeYonetim.Form1.resources
+C:\Users\Boss\Desktop\bitirme projesi\ps-main\ps-main\ps-main\KafeYonetim\obj\Debug\net8.0-windows\KafeYonetim.Form2.resources
+C:\Users\Boss\Desktop\bitirme projesi\ps-main\ps-main\ps-main\KafeYonetim\obj\Debug\net8.0-windows\KafeYonetim.Form3.resources
+C:\Users\Boss\Desktop\bitirme projesi\ps-main\ps-main\ps-main\KafeYonetim\obj\Debug\net8.0-windows\KafeYonetim.Form4.resources
+C:\Users\Boss\Desktop\bitirme projesi\ps-main\ps-main\ps-main\KafeYonetim\obj\Debug\net8.0-windows\KafeYonetim.csproj.GenerateResource.cache
+C:\Users\Boss\Desktop\bitirme projesi\ps-main\ps-main\ps-main\KafeYonetim\obj\Debug\net8.0-windows\KafeYonetim.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Boss\Desktop\bitirme projesi\ps-main\ps-main\ps-main\KafeYonetim\obj\Debug\net8.0-windows\KafeYonetim.AssemblyInfoInputs.cache
+C:\Users\Boss\Desktop\bitirme projesi\ps-main\ps-main\ps-main\KafeYonetim\obj\Debug\net8.0-windows\KafeYonetim.AssemblyInfo.cs
+C:\Users\Boss\Desktop\bitirme projesi\ps-main\ps-main\ps-main\KafeYonetim\obj\Debug\net8.0-windows\KafeYonetim.csproj.CoreCompileInputs.cache
+C:\Users\Boss\Desktop\bitirme projesi\ps-main\ps-main\ps-main\KafeYonetim\obj\Debug\net8.0-windows\KafeYonetim.dll
+C:\Users\Boss\Desktop\bitirme projesi\ps-main\ps-main\ps-main\KafeYonetim\obj\Debug\net8.0-windows\refint\KafeYonetim.dll
+C:\Users\Boss\Desktop\bitirme projesi\ps-main\ps-main\ps-main\KafeYonetim\obj\Debug\net8.0-windows\KafeYonetim.pdb
+C:\Users\Boss\Desktop\bitirme projesi\ps-main\ps-main\ps-main\KafeYonetim\obj\Debug\net8.0-windows\KafeYonetim.genruntimeconfig.cache
+C:\Users\Boss\Desktop\bitirme projesi\ps-main\ps-main\ps-main\KafeYonetim\obj\Debug\net8.0-windows\ref\KafeYonetim.dll
